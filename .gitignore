@@ -1,0 +1,22 @@
+# --- ETL Data & State (Do not commit mock data or runtime watermarks) ---
+data/raw/*.parquet
+data/*.json
+data/raw/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+.env
+
+# --- IDEs & OS Files ---
+.DS_Store
+.vscode/
+.idea/
